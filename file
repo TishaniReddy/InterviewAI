@@ -1,0 +1,65 @@
+AI-Interview-Presentation-Platform/
+│
+├── frontend/                      # Client-side code (HTML, CSS, JS)
+│   ├── index.html                 # Landing page (Home + Login)
+│   ├── dashboard.html             # Dashboard after login
+│   ├── report.html                # Performance report page
+│   ├── style.css                  # Main CSS for all pages
+│   ├── dashboard.css              # Dashboard specific styles
+│   ├── script.js                  # Handles login and API calls
+│   └── assets/
+│       ├── logo.png
+│       ├── bg-hero.jpg
+│       └── icons/
+│           ├── ai.svg
+│           ├── report.svg
+│           └── interview.svg
+│
+├── backend/                       # Server-side (Spring Boot)
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/aiinterview/platform/
+│   │   │   │   ├── controller/
+│   │   │   │   │   ├── UserController.java
+│   │   │   │   │   ├── InterviewController.java
+│   │   │   │   │   └── ReportController.java
+│   │   │   │   ├── model/
+│   │   │   │   │   ├── User.java
+│   │   │   │   │   ├── Question.java
+│   │   │   │   │   └── Report.java
+│   │   │   │   ├── repository/
+│   │   │   │   │   ├── UserRepository.java
+│   │   │   │   │   └── QuestionRepository.java
+│   │   │   │   ├── service/
+│   │   │   │   │   ├── UserService.java
+│   │   │   │   │   ├── InterviewService.java
+│   │   │   │   │   └── ReportService.java
+│   │   │   │   └── AiInterviewPlatformApplication.java
+│   │   │   └── resources/
+│   │   │       ├── application.properties
+│   │   │       └── data.sql
+│   │   └── test/java/com/aiinterview/platform/
+│   │       └── AiInterviewPlatformApplicationTests.java
+│   │
+│   └── pom.xml                    # Maven dependencies
+│
+├── database/
+│   └── schema.sql                 # SQL table creation scripts
+│
+├── ai_engine/                     # Optional AI modules (Python or API integration)
+│   ├── question_generator.py      # Uses NLP to generate questions
+│   ├── feedback_analyzer.py       # Analyzes answers and provides feedback
+│   └── requirements.txt
+│
+├── docs/                          # Documentation & presentation
+│   ├── project_abstract.docx
+│   ├── architecture_diagram.png
+│   ├── uml_diagram.png
+│   └── presentation_slides.pptx
+│
+└── README.md                      # Project overview & setup guide
+
+
+
+cd C:\Projects\JFS\backend
+node server.js
